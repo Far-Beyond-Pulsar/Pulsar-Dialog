@@ -15,8 +15,8 @@ publish = false
 [workspace.dependencies]
 # The UI framework: WGPUI and its component library, at the revisions the
 # engine pins (Pulsar-Native `crates/ui/wgpui` and `crates/ui/wgpui-component`).
-gpui-ce = { git = "https://github.com/Far-Beyond-Pulsar/WGPUI", rev = "37bb0eeb4820e4e3c69d72a0cfed49924388bc68" }
-ui = { git = "https://github.com/Far-Beyond-Pulsar/WGPUI-Component", rev = "6a2087c74d69c411d031427756ad6cbbccb17e41" }
+gpui-ce = { git = "https://github.com/Far-Beyond-Pulsar/WGPUI", rev = "d664f4eaf20cb94b11d8a1cbf3405c3e62db138c" }
+ui = { git = "https://github.com/Far-Beyond-Pulsar/WGPUI-Component", rev = "0b0badf32038092dd2143716cf1ac806c1edbfc8" }
 
 pulsar_dialog_protocol = { path = "crates/pulsar_dialog_protocol" }
 pulsar_dialog = { path = "crates/pulsar_dialog" }
@@ -31,7 +31,7 @@ rfd = "0.17"
 # WGPUI source onto the one above keeps GPUI's types a single set. The `//` URL
 # spelling is what lets a patch point at a different rev of the same repository.
 [patch."https://github.com/Far-Beyond-Pulsar/WGPUI"]
-gpui-ce = { git = "https://github.com//Far-Beyond-Pulsar/WGPUI", rev = "37bb0eeb4820e4e3c69d72a0cfed49924388bc68" }
+gpui-ce = { git = "https://github.com//Far-Beyond-Pulsar/WGPUI", rev = "d664f4eaf20cb94b11d8a1cbf3405c3e62db138c" }
 
 [profile.release]
 opt-level = "s"
