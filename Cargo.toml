@@ -25,7 +25,7 @@ anyhow = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tracing = "0.1"
-rfd = "0.17"
+rfd = "0.18"
 
 # One GPUI for the whole graph. `ui` pins its own WGPUI revision; patching the
 # WGPUI source onto the one above keeps GPUI's types a single set. The `//` URL
